@@ -1,0 +1,1 @@
+This page gives an overview of the status of Q-cases & FRACAS in terms of cycle time and resolution status
