@@ -50,6 +50,21 @@ Cases are selectable in the graph by clicking and dragging the rectangular selec
 By clicking on the filter button on the top right corner of the graph card more options become available.
 ![](https://github.com/innio-mech-dev-sim/Reliability-Management-System/blob/main/plot_q_case_report%20_period.png)
 
+It is possible to select the status of the cases to be shown in the graph:
+- Open at the end of the report period
+- In progress status at the end of the report period (default)
+- Closed within the report period and in closed status at the end of the report period
+
+It is possible to select to display the:
+- cycle time (time spent in inprogress status)
+- backlog time (time spent in open status)
+
+It is possible to make the color of the case markers reflect the:
+- status of the case
+- areas (department) assigned to the case
+- category (control loop) assigned to the case
+
+Switching on the _show timelines_ and additional graph will appear below. and when selecting cases the changes in status, category and area of the later are displayed in calendar time.
 
 
 
