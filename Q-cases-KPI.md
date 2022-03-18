@@ -48,6 +48,7 @@ Cases are selectable in the graph by clicking and dragging the rectangular selec
 
 #### Additional options
 By clicking on the filter button on the top right corner of the graph card more options become available.
+![](https://github.com/innio-mech-dev-sim/Reliability-Management-System/blob/main/plot_q_case_report%20_period.png)
 
 
 
