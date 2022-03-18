@@ -43,10 +43,10 @@ The report period is highlighted in green
 This graph and table by default show the cycle time of individual cases in progress status by the of the report period. the graph also shows the box plot of the cycle time per control loop, the overall cycle time (solid block line) and cycle time for CL1, CL0 and FRACAS together (dash black line).
 The color of the case marker indicates the status of the latter. The IDs of the Q-cases are clickable and redirect you to the Q-tool page of the case.The table is exportable to excel format by clicking on the Export button.
 
-#### Selecting Q-cases
+### Selecting Q-cases
 Cases are selectable in the graph by clicking and dragging the rectangular selector around them. The table updates and shows the selected cases.
 
-#### Additional options
+### Additional options
 By clicking on the filter button on the top right corner of the graph card more options become available.
 ![](https://github.com/innio-mech-dev-sim/Reliability-Management-System/blob/main/plot_q_case_report%20_period.png)
 
