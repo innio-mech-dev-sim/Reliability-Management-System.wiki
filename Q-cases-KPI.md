@@ -2,7 +2,7 @@ This page gives an overview of the status of Q-cases & FRACAS in terms of cycle 
 
 ## Index
 - [Report period](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Q-cases-KPI#report-period)
-- [Area selector](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Q-cases-KPI#area-period)
+- [Area selector](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Q-cases-KPI#area-selector)
 - [Summary table](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Q-cases-KPI#summary-table)
 - [New Cases table](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Q-cases-KPI#new-cases-table)
 - [Mean cycle time graph](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Q-cases-KPI#mean-cycle-time-graph)
