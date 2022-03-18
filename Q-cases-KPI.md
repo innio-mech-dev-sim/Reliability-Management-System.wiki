@@ -1,6 +1,31 @@
 This page gives an overview of the status of Q-cases & FRACAS in terms of cycle time and resolution status
 
-#### Report period
+# Index
+
+## Report period
 
 The report period for the  quality cases is set in selecting the appropriate date in the the date selector.  
 ![](https://github.com/innio-mech-dev-sim/Reliability-Management-System/blob/main/date_selector_q_case_report%20_period.PNG)
+
+## Area selector
+
+The ares selector is used to select the quality cases based on the assigned department. The default value is Engineering
+
+## Summary Table
+
+The summary table reflects the status of the quality case for the area and period selected.
+- *New*: new cases created in the selected period
+- *Open*: cases in open status (OPEN) at the end of the report period
+- *In progress*: cases in progress status (CONTAINMENT DEFINITION, ANALYSIS FINISHED, TECHNICAL RELEASE,
+                      FIELD VALIDATION NPI PLANNED) at the end of the report period
+- *Closed*: cases in closed status (CCB RELEASE, CASE EXECUTION AND COST TRACKING, FLEET PROGRAM RELEASE, CLOSED) in the report period and are still closed at the end of the report period.
+
+- *Closed YTD*: same as for closed but the period of interest is from the 1st of January of year of the end report date and the end report date
+- *One off*: One off cases
+- *Avg. CT*: Average cycle time is the average time cases in progress status have been in progress status.
+
+## New Cases
+A table with  the quality cases created within the report period. The IDs of the Q-cases are clickable and redirect you to the Q-tool page of the case.
+
+## Mean cycle time
+
