@@ -12,5 +12,6 @@ Please report found issues and bugs in the [issues page](https://github.com/inni
 
 The Wiki page is structured following the RMS website structure.
 
-- Home
-- Platform  (T9, T6, T4 , T3)
+1. Platform  (T9, T6, T4 , T3)
+    1. Field Validation
+2. Q-cases KPIs
