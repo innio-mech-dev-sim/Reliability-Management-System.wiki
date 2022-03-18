@@ -14,18 +14,27 @@ The ares selector is used to select the quality cases based on the assigned depa
 ## Summary Table
 
 The summary table reflects the status of the quality case for the area and period selected.
-- *New*: new cases created in the selected period
-- *Open*: cases in open status (OPEN) at the end of the report period
-- *In progress*: cases in progress status (CONTAINMENT DEFINITION, ANALYSIS FINISHED, TECHNICAL RELEASE,
-                      FIELD VALIDATION NPI PLANNED) at the end of the report period
-- *Closed*: cases in closed status (CCB RELEASE, CASE EXECUTION AND COST TRACKING, FLEET PROGRAM RELEASE, CLOSED) in the report period and are still closed at the end of the report period.
+- **New**: new cases created in the *selected period*
+- **Open**: cases in open status (OPEN) at the *end of the report period*
+- **In progress**: cases in progress status (CONTAINMENT DEFINITION, ANALYSIS FINISHED, TECHNICAL RELEASE,
+                      FIELD VALIDATION NPI PLANNED) at the *end of the report period*
+- **Closed**: cases in closed status (CCB RELEASE, CASE EXECUTION AND COST TRACKING, FLEET PROGRAM RELEASE, CLOSED) in the *report period* and are still closed at the *end of the report period*.
 
-- *Closed YTD*: same as for closed but the period of interest is from the 1st of January of year of the end report date and the end report date
-- *One off*: One off cases
-- *Avg. CT*: Average cycle time is the average time cases in progress status have been in progress status.
+- **Closed YTD**: same as for closed but the period of interest is from the 1st of January of year of the end report date and the end report date
+- **One off**: One off cases
+- **Avg. CT**: Average cycle time is the average time cases in progress status have been *in progress* status.
 
 ## New Cases
 A table with  the quality cases created within the report period. The IDs of the Q-cases are clickable and redirect you to the Q-tool page of the case.
 
 ## Mean cycle time
+The mean cycle time graph shows the average cycle time of cases in progress over time. Distinct averages are shown for the 3 control loops and in field FRACAS.
+
+The report period is highlighted in green
+
+## Q-cases volume
+This graph shows the volume of cases in progress  grouped by control loo and field FRACAS, and in open status (backlog volume).
+
+The report period is highlighted in green
+
 
