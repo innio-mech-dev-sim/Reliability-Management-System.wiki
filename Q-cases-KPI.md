@@ -9,9 +9,10 @@ The report period for the  quality cases is set in selecting the appropriate dat
 
 ## Area selector
 
-The ares selector is used to select the quality cases based on the assigned department. The default value is Engineering
+The ares selector is used to select the quality cases based on the assigned department. The default value is Engineering.  
+![](https://github.com/innio-mech-dev-sim/Reliability-Management-System/blob/main/area_q_case_report%20_period.PNG)
 
-## Summary Table
+## Summary table
 
 The summary table reflects the status of the quality case for the area and period selected.
 - **New**: new cases created in the *selected period*
@@ -24,17 +25,31 @@ The summary table reflects the status of the quality case for the area and perio
 - **One off**: One off cases
 - **Avg. CT**: Average cycle time is the average time cases in progress status have been *in progress* status.
 
-## New Cases
+## New Cases table
 A table with  the quality cases created within the report period. The IDs of the Q-cases are clickable and redirect you to the Q-tool page of the case.
 
-## Mean cycle time
+## Mean cycle time graph
 The mean cycle time graph shows the average cycle time of cases in progress over time. Distinct averages are shown for the 3 control loops and in field FRACAS.
 
 The report period is highlighted in green
 
-## Q-cases volume
+## Q-cases volume graph
 This graph shows the volume of cases in progress  grouped by control loo and field FRACAS, and in open status (backlog volume).
 
 The report period is highlighted in green
+
+## Q-cases graph and table
+
+This graph and table by default show the cycle time of individual cases in progress status by the of the report period. the graph also shows the box plot of the cycle time per control loop, the overall cycle time (solid block line) and cycle time for CL1, CL0 and FRACAS together (dash black line).
+The color of the case marker indicates the status of the latter. The IDs of the Q-cases are clickable and redirect you to the Q-tool page of the case.The table is exportable to excel format by clicking on the Export button.
+
+#### Selecting Q-cases
+Cases are selectable in the graph by clicking and dragging the rectangular selector around them. The table updates and shows the selected cases.
+
+#### Additional options
+By clicking on the filter button on the top right corner of the graph card more options become available.
+
+
+
 
 
