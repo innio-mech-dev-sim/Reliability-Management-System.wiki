@@ -1,4 +1,4 @@
-Welcome to the Reliability management system (RMS)wiki, a collection of information about the Reliability management system.
+Welcome to the Reliability management system (RMS) wiki, a collection of information about the Reliability management system.
 
 # Asking Questions
 
