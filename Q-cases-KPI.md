@@ -72,7 +72,7 @@ It is possible to make the color of the case markers reflect the:
 - areas (department) assigned to the case
 - category (control loop) assigned to the case
 
-Switching on the _show timelines_ and additional graph will appear below. and when selecting cases the changes in status, category and area of the later are displayed in calendar time.
+Switching on the _show timelines_ and selecting cases an additional graph will appear below displaying the changes in status, category and area of the later in calendar time.
 
 ## Top 10 cases in *control loop 2, 1, 0* and *FRACAS* tables
 These tables show the 10 cases per category with the highest cycle time **today**. This tables are not affected by the report period but only  by the area filter.
