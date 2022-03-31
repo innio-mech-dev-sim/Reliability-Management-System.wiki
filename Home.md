@@ -1,4 +1,4 @@
-Welcome to the [Reliability management system (RMS)](https://engineering-platforms-dashboard.apps.int.myplant.io/) wiki, a collection of information about the Reliability management system.
+Welcome to the [Reliability management system (RMS)](https://reliability-management-system.apps.int.myplant.io/) wiki, a collection of information about the Reliability management system.
 
 # Asking Questions
 
