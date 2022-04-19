@@ -6,14 +6,14 @@ Currently the analysis tool for cycle time of Q-cases and in-house FRACAS are av
 This section gives an overview of the status of Q-cases & FRACAS in terms of cycle time and resolution status
 
 ## Index
-- [Report period](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Q-cases-KPI#report-period)
-- [Area selector](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Q-cases-KPI#area-selector)
-- [Summary table](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Q-cases-KPI#summary-table)
-- [New Cases table](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Q-cases-KPI#new-cases-table)
-- [Mean cycle time graph](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Q-cases-KPI#mean-cycle-time-graph)
-    - [Selecting Q-cases](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Q-cases-KPI#selecting-q-cases)
-    - [Additional options](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Q-cases-KPI#additional-q-cases)
-- [Top 10 cases in *control loop 2, 1, 0* and *FRACAS* tables](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Q-cases-KPI#top-10-cases-in-control-loop-2-1-0-and-fracas-tables)
+- [Report period](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Process-KPIs#report-period)
+- [Area selector](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Process-KPIs#area-selector)
+- [Summary table](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Process-KPIs#summary-table)
+- [New Cases table](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Process-KPIs#new-cases-table)
+- [Mean cycle time graph](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Process-KPIs#mean-cycle-time-graph)
+    - [Selecting Q-cases](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Process-KPIs#selecting-q-cases)
+    - [Additional options](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Process-KPIs#additional-q-cases)
+- [Top 10 cases in *control loop 2, 1, 0* and *FRACAS* tables](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Process-KPIs#top-10-cases-in-control-loop-2-1-0-and-fracas-tables)
 
 ## Report period
 
@@ -86,17 +86,17 @@ These tables show the 10 cases per category with the highest cycle time **today*
 This section gives an overview of the status of Field Validation - Key Performance Indicators
 
 ## Index
-- [Key metrics](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Field-Validation-KPIs#key-metrics)
-- [Number of distinct Engines & FVs per region](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Field-Validation-KPIs#number-of-distinct-engines--fvs-per-region)
-- [Distribution of distinct engines & FVs](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Field-Validation-KPIs#distribution-of-distinct-engines--fvs)
-- [Number of FVs/Engine-Type](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Field-Validation-KPIs#number-of-fvs--engine---type)
-- [Number of Engines & FVs/Platform-Type](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Field-Validation-KPIs#number-of-engines--fvs--platform---type)
-- [Avg. FV/Engine by FV Complexity-Type](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Field-Validation-KPIs#avg-fv--engine-by-fv-complexity---type)
-- [FV Engines/Platform](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Field-Validation-KPIs#fv-engines--platform)
-- [Avg. Deviation from Plan-PVR (Closed)](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Field-Validation-KPIs#avg-deviation-from-plan---pvr-closed)
-- [Avg. Deviation from Plan-PVR (Ongoing)](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Field-Validation-KPIs#avg-deviation-from-plan---pvr-ongoing)
-- [YTD FV Cost](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Field-Validation-KPIs#avg-deviation-from-plan---pvr-ongoing)
-- [FV Cost/Platform](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Field-Validation-KPIs#fv-cost--platform)
+- [Key metrics](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Process-KPIs#key-metrics)
+- [Number of distinct Engines & FVs per region](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Process-KPIs#number-of-distinct-engines--fvs-per-region)
+- [Distribution of distinct engines & FVs](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Process-KPIs#distribution-of-distinct-engines--fvs)
+- [Number of FVs/Engine-Type](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Process-KPIs#number-of-fvs--engine---type)
+- [Number of Engines & FVs/Platform-Type](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Process-KPIs#number-of-engines--fvs--platform---type)
+- [Avg. FV/Engine by FV Complexity-Type](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Process-KPIs#avg-fv--engine-by-fv-complexity---type)
+- [FV Engines/Platform](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Process-KPIs#fv-engines--platform)
+- [Avg. Deviation from Plan-PVR (Closed)](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Process-KPIs#avg-deviation-from-plan---pvr-closed)
+- [Avg. Deviation from Plan-PVR (Ongoing)](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Process-KPIs#avg-deviation-from-plan---pvr-ongoing)
+- [YTD FV Cost](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Process-KPIs#avg-deviation-from-plan---pvr-ongoing)
+- [FV Cost/Platform](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Process-KPIs#fv-cost--platform)
 
 ## Key metrics
 
