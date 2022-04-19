@@ -1,4 +1,9 @@
-This page gives an overview of the status of Q-cases & FRACAS in terms of cycle time and resolution status
+In this section reports on the process KPIs are available.
+
+Currently the analysis tool for cycle time of Q-cases and in-house FRACAS are available in the Quality KPIs page and the relevant KPIs for Field validation are available in the Field Validation KPIs page
+
+# Quality KPIs
+This section gives an overview of the status of Q-cases & FRACAS in terms of cycle time and resolution status
 
 ## Index
 - [Report period](https://github.com/innio-mech-dev-sim/Reliability-Management-System/wiki/Q-cases-KPI#report-period)
